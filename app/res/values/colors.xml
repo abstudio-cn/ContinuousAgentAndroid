@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF0D1017</color>
+    <!-- 状态栏与 WebView 顶部渐变首段同色系，避免屏幕最顶端出现一条更暗的硬边界 -->
+    <color name="statusbar">#FF1B2545</color>
+    <color name="panel">#FF151A24</color>
+    <color name="text">#FFE6EAF2</color>
+    <color name="muted">#FF8A93A6</color>
+    <color name="accent">#FF5EEAD4</color>
+    <color name="line">#FF2A3242</color>
+</resources>

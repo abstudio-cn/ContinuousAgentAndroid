@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  无障碍服务配置：决定「能读什么、能做什么」。
+  - canRetrieveWindowContent：读控件树（看界面结构的唯一途径）
+  - canPerformGestures：派发真实手势（点击/长按/滑动）
+  - flagReportViewIds：回报 resourceId，便于稳定定位按钮
+  - flagRetrieveInteractiveWindows：多窗口场景也能读到
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault|flagReportViewIds|flagRetrieveInteractiveWindows|flagIncludeNotImportantViews"
+    android:canPerformGestures="true"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/accessibility_desc"
+    android:notificationTimeout="100"
+    android:settingsActivity="com.continuousagent.app.MainActivity" />

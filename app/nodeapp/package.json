@@ -1,0 +1,7 @@
+{
+  "name": "continuousagent-nodeapp",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ContinuousAgent 内嵌 Node 运行时（APK assets 内使用）"
+}

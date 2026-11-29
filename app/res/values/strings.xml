@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ContinuousAgent</string>
+    <string name="app_subtitle">常驻智能体 · 手机遥控端</string>
+    <string name="setup_title">服务器地址</string>
+    <string name="setup_hint">输入运行 ContinuousAgent 的电脑地址</string>
+    <string name="setup_placeholder">http://192.168.1.10:7800</string>
+    <string name="setup_connect">连接</string>
+    <string name="setup_local">用 USB 直连（127.0.0.1:7800）</string>
+    <string name="setup_note">USB 连接前请先在电脑执行：adb reverse tcp:7800 tcp:7800\n局域网连接需手机与电脑同一 WiFi。</string>
+    <string name="accessibility_label">ContinuousAgent 手机控制</string>
+    <string name="accessibility_desc">让 ContinuousAgent 读取当前界面上的控件与文字，并代为点击、滑动、输入。仅在你自己发起任务时使用；不开启则 agent 无法操作手机界面。</string>
+    <string name="menu_settings">设置</string>
+    <string name="msg_connect_failed">连接失败，请检查地址与服务状态</string>
+    <string name="ime_label">ContinuousAgent 输入法</string>
+    <string name="ime_desc">无键盘输入法，仅用于让 agent 把文字写进其他 App 的输入框（例如网页内编辑器）。不选中它时不会影响日常输入。</string>
+</resources>
